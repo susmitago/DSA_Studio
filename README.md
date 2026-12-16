@@ -108,6 +108,8 @@ Keep private credentials in the provider or deployment settings. The public demo
 
 ## Contributing
 
+For lesson proposals, compare the [visualization lesson guide](docs/visualization-lessons.md) with the [backlog review](docs/backlog-review.md) to check existing coverage.
+
 Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an [open issue](https://github.com/KanishJebaMathewM/DSA_Studio/issues) or a [good first issue](https://github.com/KanishJebaMathewM/DSA_Studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). For a new visualization, start with the [registry and generators](src/lib/visualizations/) and add tests for input validation and the resulting step sequence. For a data change, use the [catalog contribution instructions](CONTRIBUTING.md#adding-new-problems).
 
 Discuss ideas in the [Discord community](https://discord.gg/7MhyE48Au). Thanks to everyone who has contributed to the [project](https://github.com/KanishJebaMathewM/DSA_Studio/graphs/contributors).
